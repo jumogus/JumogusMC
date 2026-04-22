@@ -2,4 +2,4 @@
 
 # Версия Minecraft 1.20.1
 # Forge
-# https://Jumogus_new.exaroton.me:60403
+jumogus_new.exaroton.me:60403
